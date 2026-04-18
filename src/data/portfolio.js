@@ -1,30 +1,43 @@
-import { Github, Linkedin, Mail, Smartphone } from "lucide-react";
-
 export const portfolioData = {
     personalInfo: {
         name: "Dipika Rajput",
-        role: "Python Developer",
-        bio: "I am a passionate Python Developer with a strong foundation in web development. I enjoy building efficient, scalable applications and solving complex problems with code. My expertise spans from backend development with Django to frontend interfaces.",
+        role: ["Python Developer", "Full Stack Developer"],
+        bio: "BCA student and passionate Python developer with hands-on experience in backend, APIs, and real-world projects. Currently undergoing Full Stack training at SSS - Singaji Software Solutions, focused on building scalable applications using Python, Django REST APIs, React, and Tailwind CSS.",
         email: "dipikarajput706@gmail.com",
+        phone: "7240919265",
         linkedin: "https://www.linkedin.com/in/dipika-rajput526/",
         github: "https://github.com/DipikaRajput526",
+        location: "Khategaon, Dewas, M.P.",
     },
+    experience: [
+        {
+            company: "SSS - Singaji Software Solutions",
+            role: "Full Stack Developer Trainee",
+            duration: "March 2026 – May 2026",
+            location: "Khategaon, Dewas M.P.",
+            type: "Training",
+            description: "Currently undergoing a 3-month Full Stack training program, gaining practical experience in Python, Django REST APIs, React, and Tailwind CSS through real-world projects."
+        }
+    ],
     education: [
         {
             institution: "Sant Singaji Institute of Science & Management, Sandalpur",
             degree: "Bachelor of Computer Applications - BCA",
+            board: "Vikram University",
             year: "2023 - 2026",
             grade: "Pursuing"
         },
         {
             institution: "Stylus Public Higher Secondary School, Khategaon",
             degree: "Higher Secondary Education (PCM)",
+            board: "MP Board",
             year: "2022 - 2023",
             grade: "Completed"
         },
         {
             institution: "Stylus Public Higher Secondary School, Khategaon",
             degree: "Secondary Education",
+            board: "MP Board",
             year: "2020 - 2021",
             grade: "Completed"
         }
@@ -35,44 +48,79 @@ export const portfolioData = {
         { name: "JavaScript", category: "Frontend" },
         { name: "React", category: "Frontend" },
         { name: "Bootstrap", category: "Frontend" },
+        { name: "Tailwind CSS", category: "Frontend" },
         { name: "Python", category: "Backend" },
         { name: "Django", category: "Backend" },
+        { name: "Django REST APIs", category: "Backend" },
         { name: "Java", category: "Backend" },
         { name: "MySQL", category: "Database" },
         { name: "SQLite3", category: "Database" },
+        { name: "PostgreSQL", category: "Database" },
         { name: "VS Code", category: "Tools" },
-        { name: "Antigravity", category: "Tools" },
         { name: "Git", category: "Tools" },
         { name: "GitHub", category: "Tools" },
+        { name: "Jira", category: "Tools" },
         { name: "ChatGPT", category: "AI Tools" },
-        { name: "GitHub Copilot", category: "AI Tools" },
         { name: "Amazon Q", category: "AI Tools" },
         { name: "Gemini", category: "AI Tools" },
+        { name: "Miro", category: "AI Tools" },
+        { name: "Codex", category: "AI Tools" },
     ],
     projects: [
         {
-            title: "Smart Parking Management System",
-            description: "A system to manage parking spaces efficiently, tracking availability and bookings.",
-            techStack: ["Python", "Django", "PostgreSQL", "React", "Bootstrap", "Tailwind CSS"],
-            github: "https://github.com/pavanbbca2023-del/smart-parking-management-system"
+            title: "Assets Audit System",
+            subtitle: "AI-Based Inventory & Safety Management",
+            image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&q=80",
+            description: "A full-stack web and mobile audit platform to manage organizational assets and safety compliance across zones, enabling role-based workflows (Admin, Coordinator, Field Officer) and real-time reporting with QR/barcode-based tracking.",
+            techStack: ["React.js", "JavaScript", "Tailwind CSS", "Python", "Django REST APIs", "PostgreSQL"],
+            github: null,
+            demo: null,
+            status: "Ongoing",
+            team: true
         },
         {
-            title: "Hospital Management System",
-            description: "Comprehensive software for managing hospital operations including patient records and appointments.",
-            techStack: ["Java", "SQL"],
-            github: "https://github.com/DipikaRajput526/JavaAndSql"
+            title: "Smart Parking Management System",
+            subtitle: "Web Based Application",
+            image: "https://images.unsplash.com/photo-1506521781263-d8422e82f27a?w=600&q=80",
+            description: "A full-stack system to automate parking slot allocation, vehicle entry/exit tracking, and billing processes with real-time slot availability. Deployed on Vercel for high availability and performance.",
+            techStack: ["Python", "Django REST APIs", "React", "Tailwind CSS", "PostgreSQL"],
+            github: "https://github.com/pavanbbca2023-del/smart-parking-management-system",
+            demo: "https://smart-parking-management-system-pi.vercel.app/",
+            status: "Completed",
+            team: false
         },
         {
             title: "Ceramic Shop",
-            description: "E-commerce platform for a ceramic shop showcasing products and managing orders.",
-            techStack: ["HTML", "CSS", "JavaScript"],
-            github: "https://github.com/DipikaRajput526/Ceramic-shop"
+            subtitle: "E-Commerce Platform",
+            image: "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=600&q=80",
+            description: "E-commerce platform for a ceramic shop showcasing products and managing orders with a clean, responsive UI.",
+            techStack: ["HTML", "CSS", "JavaScript", "Bootstrap"],
+            github: "https://github.com/DipikaRajput526/Ceramic-shop",
+            demo: null,
+            status: "Completed",
+            team: false
         },
         {
             title: "Tic-Tac-Toe Game",
-            description: "A classic game implemented to demonstrate logic and UI skills.",
+            subtitle: "Browser Game",
+            image: "https://images.unsplash.com/photo-1611996575749-79a3a250f948?w=600&q=80",
+            description: "A classic game implemented to demonstrate logic and UI skills with a clean, responsive interface.",
             techStack: ["HTML", "CSS", "JavaScript", "Bootstrap"],
-            github: "https://github.com/DipikaRajput526/TicTacToeGame"
+            github: "https://github.com/DipikaRajput526/TicTacToeGame",
+            demo: null,
+            status: "Completed",
+            team: false
+        },
+        {
+            title: "Hospital Management System",
+            subtitle: "Terminal Based Application",
+            image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&q=80",
+            description: "A Java-based project to efficiently manage patients, doctors, appointments, and billing operations. Implemented with OOP principles and SQL for reliable data handling.",
+            techStack: ["Java", "SQL"],
+            github: "https://github.com/DipikaRajput526/JavaAndSql",
+            demo: null,
+            status: "Completed",
+            team: false
         }
     ]
 };
