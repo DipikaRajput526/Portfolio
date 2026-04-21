@@ -70,56 +70,67 @@ export const portfolioData = {
         {
             title: "Assets Audit System",
             subtitle: "AI-Based Inventory & Safety Management",
-            image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&q=80",
+            icon: "ShieldCheck",
+            image: "/projects/audit.png",
             description: "A full-stack web and mobile audit platform to manage organizational assets and safety compliance across zones, enabling role-based workflows (Admin, Coordinator, Field Officer) and real-time reporting with QR/barcode-based tracking.",
             techStack: ["React.js", "JavaScript", "Tailwind CSS", "Python", "Django REST APIs", "PostgreSQL"],
             github: null,
             demo: null,
-            status: "Ongoing",
             team: true
         },
         {
             title: "Smart Parking Management System",
             subtitle: "Web Based Application",
-            image: "https://images.unsplash.com/photo-1506521781263-d8422e82f27a?w=600&q=80",
+            icon: "Car",
+            image: "/projects/smart parking.png",
             description: "A full-stack system to automate parking slot allocation, vehicle entry/exit tracking, and billing processes with real-time slot availability. Deployed on Vercel for high availability and performance.",
             techStack: ["Python", "Django REST APIs", "React", "Tailwind CSS", "PostgreSQL"],
             github: "https://github.com/pavanbbca2023-del/smart-parking-management-system",
             demo: "https://smart-parking-management-system-pi.vercel.app/",
-            status: "Completed",
+            team: false
+        },
+        {
+            title: "Personal Portfolio",
+            subtitle: "Modern Developer Showcase",
+            icon: "User",
+            image: "/projects/portfolio.png",
+            description: "A premium, high-performance portfolio website built with React and Tailwind CSS. Features dynamic typing effects, glassmorphic UI elements, and a mobile-responsive design to showcase skills and projects.",
+            techStack: ["React", "Tailwind CSS", "JavaScript"],
+            github: "https://github.com/DipikaRajput526/Portfolio",
+            demo: "https://dipika-rajput-portfolio.vercel.app/",
             team: false
         },
         {
             title: "Ceramic Shop",
             subtitle: "E-Commerce Platform",
-            image: "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=600&q=80",
+            icon: "ShoppingBag",
+            image: "/projects/ceramic shop.png",
             description: "E-commerce platform for a ceramic shop showcasing products and managing orders with a clean, responsive UI.",
             techStack: ["HTML", "CSS", "JavaScript", "Bootstrap"],
             github: "https://github.com/DipikaRajput526/Ceramic-shop",
             demo: null,
-            status: "Completed",
             team: false
         },
         {
             title: "Tic-Tac-Toe Game",
             subtitle: "Browser Game",
-            image: "https://images.unsplash.com/photo-1611996575749-79a3a250f948?w=600&q=80",
+            icon: "Gamepad2",
+            image: "/projects/Tic tac toe.png",
             description: "A classic game implemented to demonstrate logic and UI skills with a clean, responsive interface.",
-            techStack: ["HTML", "CSS", "JavaScript", "Bootstrap"],
+            techStack: ["HTML", "CSS", "JavaScript"],
             github: "https://github.com/DipikaRajput526/TicTacToeGame",
             demo: null,
-            status: "Completed",
             team: false
         },
         {
             title: "Hospital Management System",
             subtitle: "Terminal Based Application",
+            icon: "Activity",
             image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&q=80",
             description: "A Java-based project to efficiently manage patients, doctors, appointments, and billing operations. Implemented with OOP principles and SQL for reliable data handling.",
-            techStack: ["Java", "SQL"],
+            techStack: ["Java", "SQL", "JDBC", "OOPs"],
             github: "https://github.com/DipikaRajput526/JavaAndSql",
             demo: null,
-            status: "Completed",
             team: false
         }
     ]
